@@ -1,0 +1,242 @@
+.testimonials {
+  padding: 5rem 2rem;
+  background: linear-gradient(135deg, #1a237e 0%, #0d47a1 100%);
+  color: white;
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonials .section-header {
+  color: white;
+}
+
+.testimonials .section-header h2 {
+  color: #fff;
+  font-size: 2.5rem;
+}
+
+.testimonials .section-header p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2.5rem;
+  margin-bottom: 4rem;
+}
+
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 2.5rem;
+  transition: all 0.3s ease;
+  animation: slideUp 0.6s ease-out;
+  color: #333;
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonial-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #ff9800, #ff6f00);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+}
+
+.testimonial-header {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.avatar {
+  font-size: 2.5rem;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff9800, #ff6f00);
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(255, 152, 0, 0.3);
+  flex-shrink: 0;
+}
+
+.testimonial-info h4 {
+  font-size: 1.15rem;
+  margin: 0;
+  font-weight: 700;
+  color: #1a237e;
+}
+
+.testimonial-info .role {
+  font-size: 0.95rem;
+  color: #ff9800;
+  margin: 0.25rem 0;
+  font-weight: 600;
+}
+
+.testimonial-info .location {
+  font-size: 0.85rem;
+  color: #999;
+  margin: 0.25rem 0;
+}
+
+.testimonial-text {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  color: #666;
+  font-style: italic;
+}
+
+.course-badge {
+  font-size: 0.85rem;
+  color: white;
+  background: #1a237e;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.testimonials-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  padding: 3rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.stat {
+  text-align: center;
+  animation: slideUp 0.8s ease-out;
+}
+
+.stat h3 {
+  font-size: 2.5rem;
+  color: #ff9800;
+  margin: 0;
+  font-weight: 800;
+}
+
+.stat p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0.5rem 0 0 0;
+  font-weight: 500;
+}
+
+.why-choose-mentixra {
+  margin-top: 5rem;
+  padding: 4rem 3rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  color: #333;
+  animation: slideUp 0.8s ease-out;
+}
+
+.why-choose-mentixra h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #1a237e;
+  margin-bottom: 3rem;
+  font-weight: 700;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #ff9800;
+  transition: all 0.3s ease;
+}
+
+.benefit-item:hover {
+  transform: translateX(8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.benefit-icon {
+  font-size: 1.8rem;
+  color: #ff9800;
+  font-weight: 800;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.benefit-item p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .testimonials {
+    padding: 3rem 1rem;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+
+  .stat h3 {
+    font-size: 2rem;
+  }
+
+  .testimonial-card {
+    padding: 1.5rem;
+  }
+
+  .why-choose-mentixra {
+    padding: 2rem 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .why-choose-mentixra h2 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .benefit-item {
+    padding: 1.25rem;
+  }
+}

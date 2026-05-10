@@ -1,0 +1,13 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Blue checkmark background -->
+  <path d="M40 60 L90 110 L160 40 L180 60 L90 150 L20 80 Z" fill="#0d47a1" stroke="#0d47a1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Orange accent line -->
+  <line x1="90" y1="50" x2="140" y2="100" stroke="#ff9800" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Pixelated effect circles -->
+  <circle cx="150" cy="30" r="5" fill="#0d47a1"/>
+  <circle cx="165" cy="20" r="4" fill="#0d47a1"/>
+  <circle cx="175" cy="35" r="3" fill="#0d47a1"/>
+  <circle cx="160" cy="45" r="4" fill="#0d47a1"/>
+</svg>

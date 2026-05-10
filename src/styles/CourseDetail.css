@@ -1,0 +1,402 @@
+.course-detail {
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding: 2rem;
+}
+
+.back-button {
+  display: inline-block;
+  background: none;
+  border: none;
+  color: #1a237e;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+}
+
+.back-button:hover {
+  color: #ff9800;
+  transform: translateX(-4px);
+}
+
+.course-not-found {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: white;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.course-not-found h2 {
+  margin-bottom: 2rem;
+}
+
+.back-btn {
+  background: linear-gradient(135deg, #ff9800, #ff6f00);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+}
+
+.course-hero {
+  background: linear-gradient(135deg, #1a237e 0%, #0d47a1 100%);
+  color: white;
+  padding: 4rem 2rem;
+  border-radius: 12px;
+  margin-bottom: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.course-icon-hero {
+  font-size: 6rem;
+  flex-shrink: 0;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.course-hero-content h1 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.course-instructor {
+  font-size: 1.1rem;
+  color: #ff9800;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.course-duration {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.course-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 3rem;
+}
+
+.course-main {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.course-section {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.course-section:last-of-type {
+  border-bottom: none;
+}
+
+.course-section h2 {
+  color: #1a237e;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #ff9800;
+}
+
+.course-description {
+  color: #555;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.learning-outcomes {
+  display: grid;
+  gap: 1rem;
+}
+
+.outcome-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #ff9800;
+}
+
+.checkmark {
+  color: #ff9800;
+  font-size: 1.2rem;
+  font-weight: bold;
+  min-width: 24px;
+}
+
+.outcome-item p {
+  color: #555;
+  margin: 0;
+}
+
+.syllabus-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.syllabus-item {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+  border-radius: 8px;
+  border-left: 4px solid #0d47a1;
+  transition: all 0.3s ease;
+}
+
+.syllabus-item:hover {
+  transform: translateX(8px);
+  box-shadow: 0 4px 12px rgba(13, 71, 161, 0.1);
+}
+
+.module-number {
+  display: inline-block;
+  background: #1a237e;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.syllabus-item h4 {
+  color: #1a237e;
+  margin: 0.5rem 0 0 0;
+  font-size: 1.05rem;
+}
+
+.course-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.detail-item {
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-top: 3px solid #ff9800;
+}
+
+.detail-item label {
+  display: block;
+  color: #ff9800;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-item p {
+  color: #1a237e;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.target-audience {
+  list-style: none;
+  padding: 0;
+}
+
+.target-audience li {
+  padding: 0.75rem 0 0.75rem 2rem;
+  color: #555;
+  position: relative;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.target-audience li:before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #ff9800;
+  font-weight: bold;
+}
+
+.target-audience li:last-child {
+  border-bottom: none;
+}
+
+.course-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  height: fit-content;
+}
+
+.enrollment-card,
+.info-card,
+.contact-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.enrollment-card {
+  background: linear-gradient(135deg, #1a237e 0%, #0d47a1 100%);
+  color: white;
+  position: sticky;
+  top: 100px;
+}
+
+.enrollment-card h3 {
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.enroll-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.enroll-button {
+  width: 100%;
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+
+.enroll-button:hover {
+  background: #ff6f00;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 152, 0, 0.3);
+}
+
+.enroll-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.enroll-benefits p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.info-card h4,
+.contact-card h4 {
+  color: #1a237e;
+  margin-bottom: 1rem;
+}
+
+.info-card p,
+.contact-card p {
+  color: #666;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.contact-card {
+  background: #f9f9f9;
+}
+
+.contact-card p.phone {
+  color: #ff9800;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 1024px) {
+  .course-container {
+    grid-template-columns: 1fr;
+  }
+
+  .course-sidebar {
+    height: auto;
+  }
+
+  .enrollment-card {
+    position: relative;
+    top: auto;
+  }
+
+  .course-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .course-hero-content h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .course-detail {
+    padding: 1rem;
+  }
+
+  .course-hero {
+    padding: 2rem 1rem;
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .course-icon-hero {
+    font-size: 4rem;
+  }
+
+  .course-main,
+  .enrollment-card,
+  .info-card,
+  .contact-card {
+    padding: 1.5rem;
+  }
+
+  .course-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .course-hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .syllabus-item {
+    padding: 1rem;
+  }
+
+  .detail-item {
+    padding: 1rem;
+  }
+}
